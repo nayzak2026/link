@@ -1,45 +1,87 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>نيزك</title>
-    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>معرض القوالب</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--c:#a65a32;--bg:#f6f1ec;--ink:#1f1a17}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font-family:'Cairo',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+header{text-align:center;padding:44px 16px 18px}
+h1{font-size:clamp(1.7rem,5vw,2.4rem);font-weight:800}
+header p{color:#78716c;margin-top:6px}
+.tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0 8px}
+.tab{border:0;font:inherit;font-weight:700;padding:9px 22px;border-radius:99px;background:#fff;color:var(--ink);cursor:pointer;box-shadow:0 2px 10px rgba(120,70,40,.08)}
+.tab.on{background:var(--c);color:#fff}
+.grid{max-width:1180px;margin:auto;padding:18px 16px 70px;display:flex;flex-wrap:wrap;gap:26px;justify-content:center}
+.card{width:340px;background:#fff;border-radius:28px;padding:20px 20px 22px;box-shadow:0 14px 36px rgba(120,70,40,.1);display:flex;flex-direction:column;align-items:center;text-align:center}
+.tag{font-size:.78rem;font-weight:700;color:var(--c);background:#f6ece4;padding:2px 12px;border-radius:99px}
+.card h2{font-size:1.15rem;font-weight:800;margin:8px 0 2px}
+.card p{font-size:.88rem;color:#78716c;min-height:3.2em}
+.phone{width:288px;height:578px;border:9px solid #1f1a17;border-radius:38px;overflow:hidden;background:#fff;margin:14px 0 16px;position:relative}
+.phone iframe{width:390px;height:780px;border:0;transform:scale(.7077);transform-origin:top right;position:absolute;top:0;right:0}
+.btns{display:flex;gap:10px;width:100%}
+.btn{flex:1;font:inherit;font-weight:700;border:0;border-radius:14px;padding:11px 8px;cursor:pointer;text-decoration:none;text-align:center;font-size:.92rem}
+.btn.p{background:var(--c);color:#fff}.btn.s{background:#f6ece4;color:var(--c)}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#1f1a17;color:#fff;padding:12px 22px;border-radius:99px;font-weight:600;opacity:0;pointer-events:none;transition:.3s}
+.toast.show{opacity:1}
+footer{text-align:center;color:#a8a29e;font-size:.85rem;padding:0 16px 30px}
+footer a{color:var(--c);font-weight:700;text-decoration:none}
+</style>
 </head>
 <body>
+<header>
+<h1>معرض القوالب</h1>
+<p>جرّب كل قالب كما سيظهر لزبائنك، ثم اختر ما يناسب نشاطك</p>
+<div class="tabs" id="tabs"></div>
+</header>
+<main class="grid" id="grid"></main>
+<footer>القوالب تجريبية والأسماء والصور للعرض فقط · <a href="https://nayzak2026.github.io/nayzak/">منصة نيزك</a></footer>
+<div class="toast" id="toast"></div>
+<script>
+// ضع رقم واتساب الاستقبال هنا (مثال: "966500000000") ليتحول زر "اختر هذا القالب" إلى رسالة واتساب
+const CONTACT_WHATSAPP = '';
 
-    <div class="container">
-        <img src="n2.png" alt="Profile" class="profile-img">
-        
-        <h1>نيزك</h1>
-        <p class="hero-p">صمم سيرتك الذاتية بتقنية NFC العالمية. اترك انطباعاً لا يُمحى بلمسة واحدة تجمع بين عبقرية التكنولوجيا وفخامة التصميم.</p>
-
-        <div class="links-container">
-            <a href="clients/client1.html" class="link-card">
-                <i class="fas fa-briefcase"></i> نماذج من اعمالنا
-            </a>
-            
-            <a href="https://wa.me/966541291284" class="link-card">
-                <i class="fab fa-whatsapp"></i>تواصل معنا واتساب 
-            </a>
-
-            <a href="https://nayzak2026.github.io/nayzak/" class="link-card">
-                <i class="fas fa-envelope"></i> البريد الإلكتروني
-            </a>
-
-            <a href="https://nayzak2026.github.io/nayzak/" class="link-card">
-                <i class="fas fa-globe"></i> موقعنا الاكتروني
-            </a>
-        </div>
-
-        <div class="social-footer">
-            <a href="#"><i class="fab fa-instagram"></i></a>
-            <a href="#"><i class="fab fa-twitter"></i></a>
-            <a href="#"><i class="fab fa-linkedin"></i></a>
-        </div>
-    </div>
-
+const GROUPS = { all: 'الكل', menu: 'قوائم الطعام', links: 'صفحات الروابط' };
+const TEMPLATES = [
+  { id: 'menu-classic', g: 'menu', name: 'قائمة الطعام — كلاسيك', desc: 'سلايدر صور، أقسام، أحجام بأسعار مختلفة، وسلة وطلب عبر واتساب.' },
+  { id: 'menu-coffee', g: 'menu', name: 'قائمة الطعام — قهوة', desc: 'تصميم دافئ بخط Cairo، بحث، وعرض شبكي أو قائمة.' },
+  { id: 'links-cards', g: 'links', name: 'صفحة روابط — بطاقة أعمال', desc: 'بطاقة أنيقة بأزرار اتصال وروابط التواصل وأوقات العمل.' },
+  { id: 'links-restaurant', g: 'links', name: 'صفحة روابط — مطاعم', desc: 'زر المنيو (رابط أو PDF) وحالة مفتوح/مغلق حسب أوقات العمل.' },
+  { id: 'links-business', g: 'links', name: 'صفحة روابط — بطاقة الخالد', desc: 'شريط علوي داكن وروابط التواصل واحداً تحت الآخر.' }
+];
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+let group = 'all';
+function msg(t) { return `مرحباً، أرغب بالقالب: ${t.name}`; }
+function render() {
+  $('tabs').innerHTML = Object.entries(GROUPS).map(([k, v]) => `<button class="tab${k === group ? ' on' : ''}" data-g="${k}">${v}</button>`).join('');
+  $('grid').innerHTML = TEMPLATES.filter(t => group === 'all' || t.g === group).map(t => `
+    <article class="card">
+      <span class="tag">${GROUPS[t.g]}</span>
+      <h2>${esc(t.name)}</h2><p>${esc(t.desc)}</p>
+      <div class="phone"><iframe src="previews/${t.id}/index.html" title="${esc(t.name)}" loading="lazy"></iframe></div>
+      <div class="btns">
+        <a class="btn s" href="previews/${t.id}/index.html" target="_blank" rel="noopener">معاينة كاملة</a>
+        ${CONTACT_WHATSAPP
+          ? `<a class="btn p" href="https://wa.me/${CONTACT_WHATSAPP}?text=${encodeURIComponent(msg(t))}" target="_blank" rel="noopener">اختر هذا القالب</a>`
+          : `<button class="btn p" data-pick="${t.id}">اختر هذا القالب</button>`}
+      </div>
+    </article>`).join('');
+}
+document.addEventListener('click', e => {
+  const g = e.target.closest('[data-g]'), p = e.target.closest('[data-pick]');
+  if (g) { group = g.dataset.g; render(); }
+  if (p) {
+    const t = TEMPLATES.find(x => x.id === p.dataset.pick), text = msg(t);
+    (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).catch(() => {}).finally(() => {
+      $('toast').textContent = `تم نسخ: ${t.name} — أرسله لنا`; $('toast').classList.add('show'); setTimeout(() => $('toast').classList.remove('show'), 2600);
+    });
+  }
+});
+render();
+</script>
 </body>
 </html>
