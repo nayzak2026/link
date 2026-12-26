@@ -1,0 +1,1070 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المنيو الإلكتروني | تصميم وتطوير منصة نيزك NIZAK</title>
+<!--
+  حقوق التصميم والتطوير: منصة نيزك NIZAK
+  الموقع الرسمي: https://nayzak2026.github.io/nayzak/
+  شعار المنصة: https://nayzak2026.github.io/nayzak/img/n2.png
+  هذا القالب جزء من حلول المنيو الإلكتروني التي تقدمها منصة نيزك.
+
+-->
+<meta name="description" content="قالب منيو إلكتروني للمطاعم، من تصميم وتطوير منصة نيزك NIZAK. حلول رقمية عربية لإدارة وعرض قوائم الطعام والطلبات عبر الإنترنت.">
+<meta name="author" content="NIZAK | منصة نيزك">
+<meta name="publisher" content="NIZAK | منصة نيزك">
+<meta name="creator" content="NIZAK Digital Platform">
+<meta name="application-name" content="NIZAK Restaurant Menu">
+<meta name="generator" content="NIZAK Platform - nayzak2026.github.io/nayzak/">
+<meta name="copyright" content="NIZAK Platform">
+<meta name="owner" content="NIZAK | منصة نيزك">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="googlebot" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="منصة نيزك | NIZAK">
+<meta property="og:title" content="منيو إلكتروني من تصميم منصة نيزك NIZAK">
+<meta property="og:description" content="قالب منيو إلكتروني للمطاعم، تصميم وتطوير منصة نيزك.">
+<meta property="og:url" content="https://nayzak2026.github.io/nayzak/">
+<meta property="og:image" content="https://nayzak2026.github.io/nayzak/img/n2.png">
+<meta property="og:image:alt" content="شعار منصة نيزك NIZAK">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="منصة نيزك NIZAK - حلول المنيو الإلكتروني">
+<meta name="twitter:description" content="قالب منيو إلكتروني من تصميم وتطوير منصة نيزك.">
+<meta name="twitter:image" content="https://nayzak2026.github.io/nayzak/img/n2.png">
+<link rel="icon" type="image/png" href="https://nayzak2026.github.io/nayzak/img/n2.png">
+<link rel="author" href="https://nayzak2026.github.io/nayzak/">
+<link rel="publisher" href="https://nayzak2026.github.io/nayzak/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "منصة نيزك",
+  "alternateName": "NIZAK",
+  "url": "https://nayzak2026.github.io/nayzak/",
+  "logo": "https://nayzak2026.github.io/nayzak/img/n2.png",
+  "description": "منصة نيزك تقدم حلولاً رقمية وتصاميم للواجهات الإلكترونية والمنيو الإلكتروني للمطاعم.",
+  "sameAs": ["https://nayzak2026.github.io/nayzak/"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --ink: #1f1a17;
+    --bg: #fbf4ee;
+    --bg-subtle: #f3e6da;
+    --panel: #FFFFFF;
+    --luxury: #a65a32;
+    --luxury-hover: #743f23;
+    --luxury-light: #f8f2ef;
+    --luxury-deep: #532d19;
+    --line: #eadccf;
+    --muted: #78716c;
+    --danger: #dc2626;
+    --shadow: 0 14px 35px -6px rgba(120, 70, 40, 0.08), 0 4px 6px -2px rgba(120, 70, 40, 0.03);
+    color-scheme: light only;
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'IBM Plex Sans Arabic', sans-serif; line-height: 1.75; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+  .container { width: min(1120px, 92%); margin: auto; }
+
+  /* القائمة العلوية واللوجو */
+  header { position: sticky; top: 0; background: rgba(251, 244, 238, 0.95); border-bottom: 1px solid var(--line); z-index: 50; backdrop-filter: blur(16px); }
+  nav { display: flex; align-items: center; justify-content: space-between; padding: 14px 24px; max-width: 1120px; margin: 0 auto; gap: 16px; }
+
+  .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; cursor: pointer; min-width: 0; }
+  .brand-logo-wrap {
+    width: 46px;
+    height: 46px;
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    background: var(--luxury);
+    flex-shrink: 0;
+  }
+  .brand-logo-wrap svg, .brand-logo-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .brand-text { display: flex; flex-direction: column; line-height: 1.15; min-width: 0; }
+  .brand-title { font-weight: 800; font-size: 1.25rem; color: var(--luxury-deep); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .brand-subtitle { font-size: 0.68rem; font-weight: 700; color: var(--luxury); letter-spacing: 1.5px; opacity: 0.85; }
+
+  .nav-links { display: flex; gap: 22px; font-size: 0.95rem; font-weight: 600; overflow-x: auto; scrollbar-width: none; }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links a { text-decoration: none; opacity: .75; white-space: nowrap; transition: opacity .2s, color .2s; }
+  .nav-links a:hover { opacity: 1; color: var(--luxury); }
+
+  .nav-cart-btn {
+    background: var(--luxury);
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 12px;
+    font-family: inherit;
+    font-weight: 700;
+    font-size: .92rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+    transition: all .2s;
+  }
+  .nav-cart-btn:hover { background: var(--luxury-hover); transform: translateY(-1px); }
+  .cart-badge {
+    background: #FFFFFF;
+    color: var(--luxury);
+    min-width: 22px;
+    height: 22px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 800;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 6px;
+  }
+
+  /* سلايدر البنر الإعلاني (820x312) */
+  .banner-slider-wrapper { padding: 24px 0 10px; }
+  .banner-slider {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 820 / 312;
+    min-height: 170px;
+    border-radius: 20px;
+    overflow: hidden;
+    background: var(--bg-subtle);
+    box-shadow: var(--shadow);
+    border: 1px solid var(--line);
+  }
+  .banner-slides { width: 100%; height: 100%; position: relative; }
+  .banner-slide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.8s ease-in-out, visibility 0.8s;
+  }
+  .banner-slide.active { opacity: 1; visibility: visible; }
+  .banner-slide img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .banner-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 42px;
+    height: 42px;
+    background: rgba(0, 0, 0, 0.55);
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 10;
+    transition: background 0.2s, transform 0.2s;
+  }
+  .banner-nav:hover { background: var(--luxury); transform: translateY(-50%) scale(1.08); }
+  .banner-nav.prev { right: 14px; }
+  .banner-nav.next { left: 14px; }
+  .banner-dots {
+    position: absolute;
+    bottom: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+    z-index: 10;
+  }
+  .banner-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.6);
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  .banner-dot.active { width: 28px; border-radius: 10px; background: #FFFFFF; }
+
+  /* الهيرو والوصف */
+  .hero { position: relative; overflow: hidden; padding: 44px 0 48px; border-bottom: 1px solid var(--line); }
+  .eyebrow { color: var(--luxury); font-weight: 700; font-size: .9rem; margin-bottom: 10px; letter-spacing: .5px; }
+  h1 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.25; margin: 0 0 14px; font-weight: 800; color: var(--luxury-deep); }
+  .hero p.lead { font-size: 1.1rem; opacity: .78; max-width: 65ch; margin: 0; }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 24px; border-radius: 12px; font-family: inherit; font-weight: 700; text-decoration: none; font-size: .96rem; border: 1px solid transparent; cursor: pointer; transition: all .2s; }
+  .btn-primary { background: var(--luxury); color: #FFFFFF; }
+  .btn-primary:hover { background: var(--luxury-hover); transform: translateY(-1px); }
+
+  /* شريط الأقسام السريع */
+  .cat-strip-wrap { position: sticky; top: 75px; z-index: 40; background: rgba(251,244,238,.94); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); padding: 12px 0; }
+  .cat-strip { display: flex; gap: 10px; overflow-x: auto; scrollbar-width: none; }
+  .cat-strip::-webkit-scrollbar { display: none; }
+  .cat-pill {
+    padding: 8px 18px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: #fff;
+    color: var(--ink);
+    font-family: inherit;
+    font-weight: 600;
+    font-size: .9rem;
+    white-space: nowrap;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all .2s;
+  }
+  .cat-pill:hover, .cat-pill.active { background: var(--luxury); color: #fff; border-color: var(--luxury); }
+
+  /* أقسام المنيو وبطاقات الأصناف */
+  .menu-section { padding: 64px 0; }
+  .menu-section:nth-of-type(even) { background: var(--bg-subtle); }
+  .section-head { margin-bottom: 32px; }
+  h2 { font-size: 1.9rem; margin: 0 0 6px; font-weight: 800; color: var(--luxury-deep); }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; box-shadow: var(--shadow); transition: transform .25s ease; }
+  .card:hover { transform: translateY(-4px); }
+  .card .thumb { width: 100%; aspect-ratio: 4/3; background: var(--bg-subtle); display: flex; align-items: center; justify-content: center; overflow: hidden; border-bottom: 1px solid var(--line); }
+  .card .thumb img { width: 100%; height: 100%; object-fit: cover; }
+  .card .thumb svg { width: 48px; height: 48px; opacity: .25; stroke: var(--luxury); }
+  .card .body { padding: 20px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .card h3 { margin: 0; font-size: 1.15rem; font-weight: 700; color: var(--ink); }
+  .card .meta { font-size: .88rem; opacity: .7; min-height: 1.4em; }
+  .card-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: auto; padding-top: 10px; }
+  .card .price { font-weight: 800; color: var(--luxury); font-size: 1.2rem; }
+  .add-cart-btn {
+    border: none;
+    background: var(--luxury);
+    color: #fff;
+    padding: 9px 14px;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: .88rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all .2s;
+  }
+  .add-cart-btn:hover { background: var(--luxury-hover); }
+
+  /* زر عرض السلة العائم */
+  .floating-cart {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 60;
+    border: none;
+    border-radius: 999px;
+    background: var(--luxury-deep);
+    color: #fff;
+    padding: 13px 24px;
+    font-family: inherit;
+    font-weight: 700;
+    font-size: .96rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    box-shadow: 0 12px 30px rgba(0,0,0,.28);
+    transition: opacity .2s, transform .2s;
+  }
+  .floating-cart.hidden { opacity: 0; pointer-events: none; transform: translate(-50%, 16px); }
+
+  /* نافذة السلة (Modal) */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(17, 24, 39, 0.55);
+    backdrop-filter: blur(4px);
+    z-index: 100;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal-box {
+    background: #fff;
+    width: min(100%, 540px);
+    max-height: 90vh;
+    border-radius: 22px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 25px 60px rgba(0,0,0,.25);
+  }
+  .modal-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 22px;
+    border-bottom: 1px solid var(--line);
+  }
+  .modal-head h3 { margin: 0; font-size: 1.2rem; color: var(--luxury-deep); }
+  .close-btn {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: none;
+    background: var(--bg-subtle);
+    font-size: 1.2rem;
+    cursor: pointer;
+    color: var(--ink);
+  }
+  .modal-body { padding: 18px 22px; overflow-y: auto; display: flex; flex-direction: column; gap: 18px; }
+
+  .cart-empty { text-align: center; padding: 34px 12px; color: #6b7280; }
+  .cart-item {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .cart-item:last-child { border-bottom: none; }
+  .cart-item-title { font-weight: 700; font-size: .98rem; }
+  .cart-item-price { font-size: .85rem; color: var(--luxury); font-weight: 600; }
+  .qty-controls { display: flex; align-items: center; gap: 8px; }
+  .qty-btn {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+    background: var(--bg-subtle);
+    font-weight: 800;
+    cursor: pointer;
+  }
+  .qty-btn:hover { border-color: var(--luxury); color: var(--luxury); }
+  .del-btn {
+    border: none;
+    background: #fee2e2;
+    color: var(--danger);
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: .8rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .cart-total-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--luxury-light);
+    padding: 14px 16px;
+    border-radius: 14px;
+    font-weight: 800;
+    color: var(--luxury-deep);
+    font-size: 1.08rem;
+  }
+
+  /* نموذج إكمال الطلب داخل السلة */
+  .checkout-form { display: flex; flex-direction: column; gap: 12px; border-top: 1px solid var(--line); padding-top: 16px; }
+  .field { display: flex; flex-direction: column; gap: 6px; }
+  label { font-size: .88rem; font-weight: 700; }
+  input, textarea {
+    padding: 11px 14px;
+    border: 1px solid var(--line);
+    border-radius: 11px;
+    font-family: inherit;
+    font-size: .95rem;
+    background: var(--bg-subtle);
+    width: 100%;
+  }
+  input:focus, textarea:focus { outline: none; border-color: var(--luxury); background: #fff; }
+  textarea { resize: vertical; min-height: 78px; }
+
+  .delivery-toggle { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .delivery-option {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: .92rem;
+    background: var(--bg-subtle);
+    transition: all .2s;
+  }
+  .delivery-option input { width: auto; accent-color: var(--luxury); }
+  .delivery-option.selected { border-color: var(--luxury); background: var(--luxury-light); color: var(--luxury-deep); }
+
+  .form-error { color: var(--danger); font-size: .86rem; font-weight: 600; display: none; }
+  .toast {
+    position: fixed;
+    top: 86px;
+    left: 50%;
+    transform: translateX(-50%) translateY(-10px);
+    background: var(--luxury-deep);
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-size: .9rem;
+    font-weight: 600;
+    opacity: 0;
+    pointer-events: none;
+    transition: all .25s;
+    z-index: 120;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  /* تنسيق الفوتر المأخوذ من styles_3.css */
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 30px 0;
+    color: var(--muted);
+    background: var(--bg-subtle);
+  }
+  .foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  .foot-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--luxury-deep);
+  }
+  .foot-brand img {
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+  }
+
+  @media (max-width: 820px) {
+    .banner-slider { aspect-ratio: 16 / 9; }
+    .grid3 { grid-template-columns: 1fr 1fr; }
+    .nav-links { display: none; }
+  }
+  @media (max-width: 800px) {
+    .foot {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
+  @media (max-width: 520px) {
+    .wrap { padding: 0 16px; }
+    nav { padding: 12px 16px; }
+    .banner-slider-wrapper { padding: 14px 0 0; }
+    .banner-nav { width: 34px; height: 34px; }
+    .grid3 { grid-template-columns: 1fr; }
+    .floating-cart { width: calc(100% - 32px); justify-content: space-between; }
+  }
+  #heroEyebrow:empty,#heroDescription:empty{display:none}
+  .grid3.is-list{grid-template-columns:1fr;gap:14px}
+  .is-list .card{flex-direction:row}
+  .is-list .card .thumb{width:140px;aspect-ratio:auto;flex:none;border-bottom:0;border-inline-end:1px solid var(--line)}
+  .is-list .card .body{flex:1}
+  .sizes{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+  .size-chip{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:4px 13px;font:inherit;font-size:.82rem;font-weight:700;cursor:pointer}
+  .size-chip.active{background:var(--luxury);color:#fff;border-color:var(--luxury)}
+  @media(max-width:560px){.is-list .card .thumb{width:104px}}
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a class="brand" href="#top">
+      <div class="brand-logo-wrap" id="brandLogoWrap"></div>
+      <div class="brand-text">
+        <span class="brand-title" id="brandName"></span>
+        <span class="brand-subtitle" id="brandSubtitle"></span>
+      </div>
+    </a>
+    <div class="nav-links" id="navLinks" hidden></div>
+    <button type="button" class="nav-cart-btn" id="openCartHeader">
+      <span>عرض السلة</span>
+      <span class="cart-badge" id="headerCartCount">0</span>
+    </button>
+  </nav>
+</header>
+
+<div id="top" class="banner-slider-wrapper">
+  <div class="wrap">
+    <div class="banner-slider" id="mainBannerSlider">
+      <button type="button" class="banner-nav prev" id="bannerPrevBtn" aria-label="السابق">&#10095;</button>
+      <div class="banner-slides" id="bannerSlidesContainer"></div>
+      <button type="button" class="banner-nav next" id="bannerNextBtn" aria-label="التالي">&#10094;</button>
+      <div class="banner-dots" id="bannerDotsContainer"></div>
+    </div>
+  </div>
+</div>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow" id="heroEyebrow"></div>
+    <h1 id="heroTitle"></h1>
+    <p class="lead" id="heroDescription"></p>
+  </div>
+</section>
+
+<div class="cat-strip-wrap">
+  <div class="wrap">
+    <div class="cat-strip" id="categoryStrip"></div>
+  </div>
+</div>
+
+<main id="menuStart"></main>
+
+<footer>
+  <div class="container foot" style="justify-content:center;text-align:center">
+    <a class="foot-brand" href="https://nayzak2026.github.io/nayzak/" target="_blank" rel="noopener noreferrer"><strong>صنع بواسطة نيزك</strong></a>
+  </div>
+</footer>
+
+<button type="button" class="floating-cart hidden" id="floatingCartBtn">
+  <span>عرض السلة (<span id="floatCartCount">0</span>)</span>
+  <span id="floatCartTotal">0 ر.س</span>
+</button>
+
+<!-- نافذة السلة وإكمال الطلب -->
+<div class="modal-backdrop" id="cartModal" aria-hidden="true">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="cartModalTitle">
+    <div class="modal-head">
+      <h3 id="cartModalTitle">سلة الطلب</h3>
+      <button type="button" class="close-btn" id="closeCartBtn" aria-label="إغلاق">×</button>
+    </div>
+    <div class="modal-body">
+      <div id="cartItemsContainer"></div>
+
+      <div class="cart-total-box" id="cartTotalBox">
+        <span id="cartTotalLabel">مجموع الطلب</span>
+        <span id="cartTotalAmount">0 ر.س</span>
+      </div>
+
+      <form class="checkout-form" id="checkoutForm" novalidate>
+        <div class="field">
+          <label for="customerName">اسم العميل *</label>
+          <input id="customerName" type="text" placeholder="أدخل اسمك الكامل" required>
+        </div>
+        <div class="field">
+          <label for="customerPhone">رقم التواصل *</label>
+          <input id="customerPhone" type="tel" inputmode="numeric" placeholder="05xxxxxxxx" required>
+        </div>
+        <div class="field">
+          <label>طريقة الاستلام *</label>
+          <div class="delivery-toggle">
+            <label class="delivery-option selected" id="optPickupLabel">
+              <input type="radio" name="fulfillment" value="استلام من الفرع" checked>
+              <span>استلام من الفرع</span>
+            </label>
+            <label class="delivery-option" id="optDeliveryLabel">
+              <input type="radio" name="fulfillment" value="توصيل">
+              <span>توصيل</span>
+            </label>
+          </div>
+        </div>
+        <div class="field" id="locationField" style="display:none;">
+          <label for="deliveryLocation">موقع التوصيل أو وصف الموقع *</label>
+          <textarea id="deliveryLocation" placeholder="مثال: حي الياسمين، شارع العليا، عمارة رقم 12، أو الصق رابط خرائط جوجل"></textarea>
+        </div>
+        <div class="form-error" id="formError"></div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">إرسال تفاصيل الطلب عبر واتساب</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast">تمت إضافة الصنف إلى السلة</div>
+
+<script>
+  const RESTAURANT_DATA = {
+  "settings": {
+    "name": "مطعم النخبة",
+    "subtitle": "",
+    "whatsappNumber": "966500000000",
+    "currency": "ر.س",
+    "deliveryFee": 10,
+    "layout": "grid",
+    "template": "classic",
+    "logo": "img/84399ab14faafe99.webp",
+    "eyebrow": "مطعم ومشويات",
+    "heroTitle": "نكهة أصيلة تصل إليك",
+    "description": "اختر طبقك المفضل وأرسل طلبك عبر واتساب",
+    "theme": {
+      "primary": "#a65a32",
+      "primaryHover": "#743f23",
+      "light": "#f8f2ef",
+      "deep": "#532d19"
+    },
+    "sliderImages": [
+      "img/9e84d26e6ddb0539.webp"
+    ]
+  },
+  "categories": [
+    {
+      "id": "c1",
+      "name": "الأطباق الرئيسية"
+    },
+    {
+      "id": "c2",
+      "name": "المقبلات"
+    },
+    {
+      "id": "c3",
+      "name": "المشروبات"
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "categoryId": "c1",
+      "name": "مندي دجاج",
+      "description": "أرز بخاري مع دجاج مدخّن",
+      "price": 18,
+      "image": "img/17f47e1af0ec1e0e.webp",
+      "variants": [
+        {
+          "id": "p1v1",
+          "name": "ربع",
+          "price": 18
+        },
+        {
+          "id": "p1v2",
+          "name": "نص",
+          "price": 32
+        },
+        {
+          "id": "p1v3",
+          "name": "كامل",
+          "price": 60
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "categoryId": "c1",
+      "name": "كبسة لحم",
+      "description": "لحم طري مع أرز كبسة",
+      "price": 35,
+      "image": "img/2ee1b7629598c0ac.webp",
+      "variants": []
+    },
+    {
+      "id": "p3",
+      "categoryId": "c1",
+      "name": "شاورما عربي",
+      "description": "خبز صاج وصوص ثوم",
+      "price": 12,
+      "image": "img/811a96d38c445d0e.webp",
+      "variants": [
+        {
+          "id": "p3v1",
+          "name": "صغير",
+          "price": 12
+        },
+        {
+          "id": "p3v2",
+          "name": "وسط",
+          "price": 15
+        },
+        {
+          "id": "p3v3",
+          "name": "كبير",
+          "price": 20
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "categoryId": "c2",
+      "name": "حمص",
+      "description": "",
+      "price": 7,
+      "image": "img/0c176adc13565761.webp",
+      "variants": [
+        {
+          "id": "p4v1",
+          "name": "وسط",
+          "price": 7
+        },
+        {
+          "id": "p4v2",
+          "name": "كبير",
+          "price": 10
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "categoryId": "c2",
+      "name": "سلطة فتوش",
+      "description": "خضار طازجة وخبز محمص",
+      "price": 9,
+      "image": "img/c40a1a1dabc42ef6.webp",
+      "variants": []
+    },
+    {
+      "id": "p6",
+      "categoryId": "c3",
+      "name": "عصير برتقال",
+      "description": "طازج",
+      "price": 8,
+      "image": "img/06d1951a191ecd0b.webp",
+      "variants": []
+    },
+    {
+      "id": "p7",
+      "categoryId": "c3",
+      "name": "شاي كرك",
+      "description": "",
+      "price": 5,
+      "image": "",
+      "variants": []
+    }
+  ]
+};
+
+  const s = RESTAURANT_DATA.settings;
+  const root = document.documentElement;
+  if (s.theme) {
+    root.style.setProperty('--luxury', s.theme.primary);
+    root.style.setProperty('--luxury-hover', s.theme.primaryHover);
+    root.style.setProperty('--luxury-light', s.theme.light);
+    root.style.setProperty('--luxury-deep', s.theme.deep);
+  }
+
+  document.title = `${s.name} | المنيو الإلكتروني`;
+  document.getElementById('brandName').textContent = s.name;
+  document.getElementById('brandSubtitle').textContent = s.subtitle || '';
+  document.getElementById('heroEyebrow').textContent = s.eyebrow || '';
+  document.getElementById('heroTitle').textContent = s.heroTitle || s.name;
+  document.getElementById('heroDescription').textContent = s.description || '';
+
+  function escapeHtml(str) {
+    const d = document.createElement('div');
+    d.textContent = str == null ? '' : String(str);
+    return d.innerHTML;
+  }
+
+  function formatPrice(n) {
+    return `${Number(n || 0).toLocaleString('ar-SA', { maximumFractionDigits: 2 })} ${s.currency || 'ر.س'}`;
+  }
+
+  const logoWrap = document.getElementById('brandLogoWrap');
+  logoWrap.innerHTML = s.logo
+    ? `<img src="${s.logo}" alt="شعار ${escapeHtml(s.name)}">`
+    : `<svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="48" height="48" rx="14" fill="${s.theme?.primary || '#a65a32'}"/><text x="50%" y="54%" text-anchor="middle" dominant-baseline="middle" fill="#FFFFFF" font-size="20" font-weight="800" font-family="Arial">${escapeHtml([...s.name][0] || "")}</text></svg>`;
+
+  const bannerContainer = document.getElementById('bannerSlidesContainer');
+  const dotsContainer = document.getElementById('bannerDotsContainer');
+  const banners = s.sliderImages || [];
+  let currentBannerIndex = 0;
+  let bannerTimer = null;
+
+  if (banners.length > 0) {
+    bannerContainer.innerHTML = banners.map((src, i) => `
+      <div class="banner-slide ${i === 0 ? 'active' : ''}">
+        <img src="${src}" alt="صورة عرض ${i + 1}" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=\\'http://www.w3.org/2000/svg\\' width=\\'820\\' height=\\'312\\'><rect width=\\'100%\\' height=\\'100%\\' fill=\\'${encodeURIComponent(s.theme?.primary || '#a65a32')}\\'/><text x=\\'50%\\' y=\\'50%\\' fill=\\'%23ffffff\\' font-size=\\'26\\' font-family=\\'sans-serif\\' text-anchor=\\'middle\\' dominant-baseline=\\'middle\\'>${encodeURIComponent(s.name)} - صورة ${i + 1}</text></svg>'">
+      </div>
+    `).join('');
+
+    dotsContainer.innerHTML = banners.map((_, i) => `<span class="banner-dot ${i === 0 ? 'active' : ''}" data-idx="${i}"></span>`).join('');
+
+    const slides = bannerContainer.querySelectorAll('.banner-slide');
+    const dots = dotsContainer.querySelectorAll('.banner-dot');
+
+    function goToBanner(index) {
+      slides[currentBannerIndex].classList.remove('active');
+      dots[currentBannerIndex].classList.remove('active');
+      currentBannerIndex = (index + banners.length) % banners.length;
+      slides[currentBannerIndex].classList.add('active');
+      dots[currentBannerIndex].classList.add('active');
+    }
+
+    function startBannerAutoplay() {
+      if (bannerTimer) clearInterval(bannerTimer);
+      bannerTimer = setInterval(() => goToBanner(currentBannerIndex + 1), 4000);
+    }
+
+    document.getElementById('bannerNextBtn').addEventListener('click', () => { goToBanner(currentBannerIndex + 1); startBannerAutoplay(); });
+    document.getElementById('bannerPrevBtn').addEventListener('click', () => { goToBanner(currentBannerIndex - 1); startBannerAutoplay(); });
+    dots.forEach(dot => dot.addEventListener('click', e => { goToBanner(parseInt(e.target.dataset.idx, 10)); startBannerAutoplay(); }));
+
+    const sliderEl = document.getElementById('mainBannerSlider');
+    sliderEl.addEventListener('mouseenter', () => clearInterval(bannerTimer));
+    sliderEl.addEventListener('mouseleave', startBannerAutoplay);
+    startBannerAutoplay();
+  }
+
+  const navLinks = document.getElementById('navLinks');
+  const categoryStrip = document.getElementById('categoryStrip');
+  const menuStart = document.getElementById('menuStart');
+
+  let activeCat = RESTAURANT_DATA.categories[0]?.id;
+  const isList = s.layout === 'list';
+
+  categoryStrip.innerHTML = RESTAURANT_DATA.categories.map(c => `<button type="button" class="cat-pill" data-cat="${escapeHtml(c.id)}">${escapeHtml(c.name)}</button>`).join('');
+
+  function cardHtml(p) {
+    const vs = p.variants || [];
+    const sizes = vs.length ? `<div class="sizes">${vs.map((v, i) => `<button type="button" class="size-chip${i ? '' : ' active'}" data-size="${escapeHtml(v.id)}">${escapeHtml(v.name)}</button>`).join('')}</div>` : '';
+    const price = vs.length ? vs[0].price : p.price;
+    return `
+      <div class="card" data-pid="${escapeHtml(p.id)}">
+        <div class="thumb">
+          ${p.image
+            ? `<img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.name)}" loading="lazy" onerror="this.remove()">`
+            : `<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M4 11h16M5 11a7 7 0 0 1 14 0M3 14h18a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>`}
+        </div>
+        <div class="body">
+          <h3>${escapeHtml(p.name)}</h3>
+          <div class="meta">${escapeHtml(p.description || '')}</div>
+          ${sizes}
+          <div class="card-foot">
+            <span class="price">${formatPrice(price)}</span>
+            <button type="button" class="add-cart-btn" data-add="${escapeHtml(p.id)}">＋ أضف للسلة</button>
+          </div>
+        </div>
+      </div>`;
+  }
+
+  function renderMenu() {
+    categoryStrip.querySelectorAll('.cat-pill').forEach(el => el.classList.toggle('active', el.dataset.cat === activeCat));
+    const cat = RESTAURANT_DATA.categories.find(c => c.id === activeCat);
+    if (!cat) { menuStart.innerHTML = ''; return; }
+    const items = RESTAURANT_DATA.products.filter(p => p.categoryId === cat.id);
+    menuStart.innerHTML = `
+      <section class="menu-section" id="cat-${escapeHtml(cat.id)}">
+        <div class="wrap">
+          <div class="section-head"><div class="eyebrow">قسم المنيو</div><h2>${escapeHtml(cat.name)}</h2></div>
+          <div class="grid3${isList ? ' is-list' : ''}">${items.map(cardHtml).join('')}</div>
+        </div>
+      </section>`;
+  }
+
+  categoryStrip.addEventListener('click', e => {
+    const pill = e.target.closest('[data-cat]');
+    if (!pill) return;
+    activeCat = pill.dataset.cat;
+    renderMenu();
+  });
+  renderMenu();
+
+  { const seen = new Set(); RESTAURANT_DATA.products.forEach(p => { [p.id, ...(p.variants || []).map(v => v.id)].forEach(id => { if (seen.has(id)) console.error('رقم مكرر:', id, p.name); seen.add(id); }); }); }
+
+  let cart = [];
+
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(showToast._timer);
+    showToast._timer = setTimeout(() => t.classList.remove('show'), 1800);
+  }
+
+  function getFee() {
+    const d = document.querySelector('input[name="fulfillment"]:checked')?.value === 'توصيل';
+    return d ? Number(s.deliveryFee) || 0 : 0;
+  }
+
+  function getCartStats() {
+    const count = cart.reduce((sum, item) => sum + item.qty, 0);
+    const total = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+    return { count, total };
+  }
+
+  function updateCartUI() {
+    const { count, total } = getCartStats();
+    document.getElementById('headerCartCount').textContent = count;
+    document.getElementById('floatCartCount').textContent = count;
+    document.getElementById('floatCartTotal').textContent = formatPrice(total);
+    const fee = getFee();
+    document.getElementById('cartTotalAmount').textContent = formatPrice(total + fee);
+    document.getElementById('cartTotalLabel').textContent = fee ? `مجموع الطلب (شامل توصيل ${formatPrice(fee)})` : 'مجموع الطلب';
+
+    document.getElementById('floatingCartBtn').classList.toggle('hidden', count === 0);
+
+    const box = document.getElementById('cartItemsContainer');
+    const checkoutForm = document.getElementById('checkoutForm');
+    const totalBox = document.getElementById('cartTotalBox');
+
+    if (cart.length === 0) {
+      box.innerHTML = `<div class="cart-empty">السلة فارغة حالياً. أضف أصنافك من المنيو للبدء بالطلب.</div>`;
+      checkoutForm.style.display = 'none';
+      totalBox.style.display = 'none';
+      return;
+    }
+
+    checkoutForm.style.display = 'flex';
+    totalBox.style.display = 'flex';
+    box.innerHTML = cart.map(item => `
+      <div class="cart-item">
+        <div>
+          <div class="cart-item-title">${escapeHtml(item.name)}</div>
+          <div class="cart-item-price">${formatPrice(item.price)} × ${item.qty} = ${formatPrice(item.price * item.qty)}</div>
+        </div>
+        <div class="qty-controls">
+          <button type="button" class="qty-btn" data-dec="${escapeHtml(item.id)}" aria-label="إنقاص">−</button>
+          <b>${item.qty}</b>
+          <button type="button" class="qty-btn" data-inc="${escapeHtml(item.id)}" aria-label="زيادة">+</button>
+          <button type="button" class="del-btn" data-del="${escapeHtml(item.id)}">حذف</button>
+        </div>
+      </div>
+    `).join('');
+  }
+
+  document.addEventListener('click', e => {
+    const chip = e.target.closest('[data-size]');
+    if (chip) {
+      const card = chip.closest('.card');
+      const prod = RESTAURANT_DATA.products.find(p => p.id === card.dataset.pid);
+      card.querySelectorAll('.size-chip').forEach(c => c.classList.toggle('active', c === chip));
+      card.querySelector('.price').textContent = formatPrice(prod.variants.find(v => v.id === chip.dataset.size).price);
+      return;
+    }
+
+    const addBtn = e.target.closest('[data-add]');
+    if (addBtn) {
+      const id = addBtn.dataset.add;
+      const prod = RESTAURANT_DATA.products.find(p => p.id === id);
+      if (!prod) return;
+      const vid = addBtn.closest('.card').querySelector('.size-chip.active')?.dataset.size;
+      const v = vid && (prod.variants || []).find(x => x.id === vid);
+      const key = v ? v.id : prod.id;
+      const label = v ? `${prod.name} (${v.name})` : prod.name;
+      const existing = cart.find(i => i.id === key);
+      if (existing) existing.qty += 1;
+      else cart.push({ id: key, name: label, price: Number(v ? v.price : prod.price) || 0, qty: 1 });
+      updateCartUI();
+      showToast(`تمت إضافة "${label}" إلى السلة`);
+      return;
+    }
+
+    const inc = e.target.closest('[data-inc]');
+    if (inc) {
+      const item = cart.find(i => i.id === inc.dataset.inc);
+      if (item) item.qty += 1;
+      updateCartUI();
+      return;
+    }
+
+    const dec = e.target.closest('[data-dec]');
+    if (dec) {
+      const item = cart.find(i => i.id === dec.dataset.dec);
+      if (item) {
+        item.qty -= 1;
+        if (item.qty <= 0) cart = cart.filter(i => i.id !== item.id);
+      }
+      updateCartUI();
+      return;
+    }
+
+    const del = e.target.closest('[data-del]');
+    if (del) {
+      cart = cart.filter(i => i.id !== del.dataset.del);
+      updateCartUI();
+    }
+  });
+
+  const cartModal = document.getElementById('cartModal');
+  function openCart() { updateCartUI(); cartModal.classList.add('open'); cartModal.setAttribute('aria-hidden', 'false'); }
+  function closeCart() { cartModal.classList.remove('open'); cartModal.setAttribute('aria-hidden', 'true'); }
+
+  document.getElementById('openCartHeader').addEventListener('click', openCart);
+  document.getElementById('floatingCartBtn').addEventListener('click', openCart);
+  document.getElementById('closeCartBtn').addEventListener('click', closeCart);
+  cartModal.addEventListener('click', e => { if (e.target === cartModal) closeCart(); });
+
+  const locationField = document.getElementById('locationField');
+  const deliveryLocation = document.getElementById('deliveryLocation');
+  const optPickupLabel = document.getElementById('optPickupLabel');
+  const optDeliveryLabel = document.getElementById('optDeliveryLabel');
+
+  document.querySelectorAll('input[name="fulfillment"]').forEach(radio => {
+    radio.addEventListener('change', () => {
+      const isDelivery = radio.value === 'توصيل' && radio.checked;
+      locationField.style.display = isDelivery ? 'flex' : 'none';
+      deliveryLocation.required = isDelivery;
+      optPickupLabel.classList.toggle('selected', !isDelivery);
+      optDeliveryLabel.classList.toggle('selected', isDelivery);
+      updateCartUI();
+    });
+  });
+
+  function cleanPhoneNumber(str) {
+    const arabicNums = ['٠', '١', '٢', '٣', '٤', '٥', '٦', '٧', '٨', '٩'];
+    let clean = str.replace(/[٠-٩]/g, d => arabicNums.indexOf(d)).replace(/[\s\-\+]/g, '');
+    if (clean.startsWith('9665')) clean = '0' + clean.substring(3);
+    else if (clean.startsWith('009665')) clean = '0' + clean.substring(5);
+    return clean;
+  }
+
+  document.getElementById('checkoutForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const errEl = document.getElementById('formError');
+    errEl.style.display = 'none';
+
+    if (cart.length === 0) return;
+
+    const name = document.getElementById('customerName').value.trim();
+    const phone = cleanPhoneNumber(document.getElementById('customerPhone').value.trim());
+    const fulfillment = document.querySelector('input[name="fulfillment"]:checked')?.value || 'استلام من الفرع';
+    const locationText = deliveryLocation.value.trim();
+
+    if (!name) {
+      errEl.textContent = 'الرجاء كتابة اسم العميل.';
+      errEl.style.display = 'block';
+      return;
+    }
+    if (!/^05[0-9]{8}$/.test(phone)) {
+      errEl.textContent = 'الرجاء إدخال رقم جوال سعودي صحيح يبدأ بـ 05 ويتكون من 10 أرقام.';
+      errEl.style.display = 'block';
+      return;
+    }
+    if (fulfillment === 'توصيل' && !locationText) {
+      errEl.textContent = 'الرجاء كتابة موقع التوصيل أو وصف الموقع.';
+      errEl.style.display = 'block';
+      return;
+    }
+
+    const { total } = getCartStats();
+    let msg = `طلب جديد - ${s.name}\n`;
+    msg += `━━━━━━━━━━━━━━\n`;
+    msg += `الاسم: ${name}\n`;
+    msg += `رقم الجوال: ${phone}\n`;
+    msg += `طريقة الاستلام: ${fulfillment}\n`;
+    if (fulfillment === 'توصيل') {
+      msg += `الموقع / الوصف: ${locationText}\n`;
+    }
+    msg += `━━━━━━━━━━━━━━\n`;
+    msg += `تفاصيل الطلب:\n`;
+    cart.forEach((item, idx) => {
+      msg += `${idx + 1}. ${item.name} × ${item.qty} = ${formatPrice(item.price * item.qty)}\n`;
+    });
+    msg += `━━━━━━━━━━━━━━\n`;
+    const fee = getFee();
+    msg += `المجموع: ${formatPrice(total)}\n`;
+    if (fee) msg += `رسوم التوصيل: ${formatPrice(fee)}\n`;
+    msg += `الإجمالي: ${formatPrice(total + fee)}`;
+
+    const a = document.createElement('a');
+    a.href = `https://wa.me/${s.whatsappNumber}?text=${encodeURIComponent(msg)}`;
+    a.target = '_blank'; a.rel = 'noopener noreferrer';
+    document.body.appendChild(a); a.click(); a.remove();
+    closeCart();
+  });
+
+  updateCartUI();
+</script>
+</body>
+</html>

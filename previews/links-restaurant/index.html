@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ff4d00">
+<title>مطعم النخبة</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root {
+    --main-orange: #ff4d00;
+    --light-bg: #fdfdfd;
+    --text-dark: #2d3436;
+    --verified-blue: #1d9bf0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+}
+
+body {
+    background: url('https://www.transparenttextures.com/patterns/food.png'), #f0f2f5;
+        min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.restaurant-container {
+    width: 100%;
+    max-width: 420px;
+}
+
+.food-card {
+    background: var(--light-bg);
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.cover-photo {
+    height: 100px;
+    background: linear-gradient(45deg, var(--main-orange), #ff8500);
+}
+
+.profile-header {
+    text-align: center;
+    margin-top: -50px;
+    padding: 0 20px 20px;
+}
+
+.logo-area {
+    position: relative;
+    display: inline-block;
+}
+
+.res-logo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    background: white;
+}
+
+.verified-badge {
+    position: absolute;
+    bottom: 10px;
+    right: 5px;
+    color: var(--verified-blue);
+    background: white;
+    border-radius: 50%;
+    font-size: 1.2rem;
+}
+
+h1 {
+    font-size: 1.4rem;
+    margin-top: 15px;
+    color: var(--text-dark);
+}
+
+.category {
+    font-size: 0.9rem;
+    color: var(--main-orange);
+    font-weight: 400;
+}
+
+.description {
+    font-size: 0.85rem;
+    color: #636e72;
+    margin-top: 8px;
+    line-height: 1.6;
+}
+
+/* زر المنيو الرئيسي */
+.main-actions {
+    padding: 0 25px 20px;
+}
+
+.menu-btn {
+    display: block;
+    background: var(--main-orange);
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    border-radius: 15px;
+    font-weight: 700;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(255, 77, 0, 0.2);
+    transition: 0.3s;
+}
+
+.menu-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 25px rgba(255, 77, 0, 0.3);
+}
+
+/* شبكة التواصل */
+.social-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    padding: 0 25px 25px;
+}
+
+.grid-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 18px;
+    text-decoration: none;
+    color: var(--text-dark);
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.grid-item i {
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+}
+
+.grid-item:hover { background: #eee; }
+.insta i { color: #e4405f; }
+.whatsapp i { color: #25d366; }
+.tiktok i { color: #000; }
+.location i { color: #eb4d4b; }
+
+/* شريط الحالة */
+.status-bar {
+    background: #f1f2f6;
+    padding: 12px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #2f3542;
+}
+
+.open-now { color: #2ecc71; }
+
+.footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.8rem;
+    color: #888;
+}
+
+.footer a { color: var(--main-orange); text-decoration: none; }
+/* إضافات لوحة التحكم */
+.grid-item i{color:var(--ic,#555)}
+.insta i{color:#e4405f}.whatsapp i{color:#25d366}.tiktok i{color:#000}.location i{color:#eb4d4b}
+.res-logo.ph{display:grid;place-content:center;background:var(--main-orange);color:#fff;font-size:2.6rem;font-weight:900}
+.closed-now{color:#e74c3c}
+.hours-box{margin:0 25px 20px;padding:12px 16px;background:#f8f9fa;border-radius:18px;font-size:.85rem;font-weight:600}
+.hours-box h3{font-size:.9rem;margin-bottom:6px}.hours-row{display:flex;justify-content:space-between;padding:3px 0}
+.menu-btn{box-shadow:0 10px 20px color-mix(in srgb,var(--main-orange) 25%,transparent)}
+
+</style>
+</head>
+<body>
+<div class="restaurant-container">
+<div class="food-card">
+<div class="cover-photo"></div>
+<div class="profile-header">
+<div class="logo-area">
+<img src="img/7cac759f7f05e639.png" alt="مطعم النخبة" class="res-logo">
+<i class="fas fa-check-circle verified-badge"></i>
+</div>
+<h1>مطعم النخبة <span class="category">| مأكولات شرقية</span></h1>
+<p class="description">نقدم لكم أشهى الأطباق المحضرة بكل حب يومياً</p>
+</div>
+<div class="main-actions"><a href="https://example.com/menu" class="menu-btn" target="_blank" rel="noopener"><i class="fas fa-utensils"></i> تصفح القائمة (المنيو)</a></div>
+<div class="social-grid">
+<a href="https://wa.me/966500000000" class="grid-item whatsapp" target="_blank" rel="noopener" style="--ic:#555"><i class="fab fa-whatsapp"></i><span>طلب واتساب</span></a>
+<a href="tel:0500000000" class="grid-item " target="_blank" rel="noopener" style="--ic:#0f9d9a"><i class="fas fa-phone"></i><span>اتصال</span></a>
+<a href="https://instagram.com/example" class="grid-item insta" target="_blank" rel="noopener" style="--ic:#e1306c"><i class="fab fa-instagram"></i><span>إنستغرام</span></a>
+<a href="https://tiktok.com/@example" class="grid-item tiktok" target="_blank" rel="noopener" style="--ic:#111111"><i class="fab fa-tiktok"></i><span>تيك توك</span></a>
+<a href="https://snapchat.com/add/example" class="grid-item " target="_blank" rel="noopener" style="--ic:#e6b800"><i class="fab fa-snapchat-ghost"></i><span>سناب شات</span></a>
+<a href="https://maps.google.com" class="grid-item location" target="_blank" rel="noopener" style="--ic:#e11d48"><i class="fas fa-map-marker-alt"></i><span>موقعنا على الخريطة</span></a>
+</div>
+<div class="hours-box"><h3><i class="far fa-clock"></i> أوقات العمل</h3><div class="hours-row"><span>السبت - الخميس</span><span>9:00 ص - 11:00 م</span></div></div>
+<div class="status-bar"><span class="open-now" id="st"></span><span class="delivery"><i class="fas fa-motorcycle"></i> متاح التوصيل</span></div>
+</div>
+<footer class="footer">تم التطوير بواسطة <a href="https://nayzak2026.github.io/nayzak/">منصة نيزك</a></footer>
+</div>
+<script>
+(function(){var H=[{"d":[6,0,1,2,3,4],"o":540,"c":1380}],TZ="Asia/Riyadh",W={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6},el=document.getElementById('st');
+function isOpen(){var p={};new Intl.DateTimeFormat('en-US',{timeZone:TZ,weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+var d=W[p.weekday],m=(+p.hour)*60+(+p.minute),y=(d+6)%7;
+return H.some(function(r){var t=r.d.indexOf(d)>-1;if(r.o===r.c)return t;if(r.c>r.o)return t&&m>=r.o&&m<r.c;return (t&&m>=r.o)||(r.d.indexOf(y)>-1&&m<r.c)})}
+function u(){var o=isOpen();el.textContent=o?'● مفتوح الآن':'● مغلق الآن';el.className=o?'open-now':'open-now closed-now'}
+u();setInterval(u,60000)})();
+</script>
+</body>
+</html>
